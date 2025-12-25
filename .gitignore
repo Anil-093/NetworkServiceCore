@@ -1,0 +1,38 @@
+# Xcode
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+!Package.swift
+
+# SPM
+.build/
+.swiftpm/
+*.xcodeproj/
+DerivedData/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# User-specific files
+xcuserdata/
+*.xcuserstate
+
+# Build artifacts
+build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+Packages/
+Package.pins
+Package.resolved
+.build/
+
